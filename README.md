@@ -120,6 +120,8 @@ ros2 launch armstand_moveit_config demo.launch.py
 
 Pick a goal state such as `ready` and click **Plan & Execute**. The joint angles are published on `/joint_states` (radians), which is the topic to forward to real motors.
 
+Step-by-step guide with screenshots: [docs/moveit_setup_assistant_guide.pdf](docs/moveit_setup_assistant_guide.pdf).
+
 To edit it again: `ros2 launch armstand_moveit_config setup_assistant.launch.py`. Regenerating overwrites three hand fixes in `config/`: float values and acceleration limits in `joint_limits.yaml`, and `action_ns` in `moveit_controllers.yaml`.
 
 ### Stop
